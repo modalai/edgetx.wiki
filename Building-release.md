@@ -11,6 +11,3 @@ To push firmware with st-link
 ```
 st-flash write ./arm-none-eabi/firmware.bin 0x08000000
 ```
-
-Warning!:
-Updating with USB required Release binary, debug binary will brick if flashing over USB
